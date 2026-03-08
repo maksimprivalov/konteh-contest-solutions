@@ -1,0 +1,18 @@
+You are given the root of a binary tree.
+A node is considered **dominant** if on the path from the root to that node there is *no node with a greater value*.
+Return the number of **dominant** nodes in the tree.
+
+Input Format:
+The first line contains an integer **n** - the number of nodes.
+The next **n** lines describe the tree in level-order format.
+Each line contains either an integer value or **"null"**.
+*// Note that the function with the required parameters is already provided.*
+***Level-order format** lists the nodes of the binary tree level by level from top to bottom and from left to right.
+The string **"null"** represents a missing child node.*
+
+Constraints
+- 1 <= n <= 10^5
+- -10^4 <= Node.val <= 10^4
+
+Output Format
+Return a single integer - the number of **dominant** nodes.
