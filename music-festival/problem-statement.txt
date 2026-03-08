@@ -1,0 +1,26 @@
+The city has a beautiful embankment that looks especially charming at night. Along the entire embankment, there are street lamps softly illuminating the walkway. In total, there are **n** lamps, each located at a certain distance from the beginning of the embankment.
+
+Andrey is organizing an open-air night music festival. He wants to set up two small stages near two different lamps. Each stage will host its own band.
+
+However, Andrey understands that if the stages are placed too close to each other, the sound will overlap and the music will blend together. Due to the acoustic properties of the embankment, if the distance between the two stages does not exceed **r** meters *(<= **r**)*, the sound from one stage will interfere with the other.
+
+Andrey wants to choose two lamps such that the distance between them is strictly greater than **r** meters.
+
+**Determine the number of ways to choose two distinct lamps for placing the stages so that the music does not interfere**.
+
+
+input:
+The first line contains two space-separated integers, **n** and **r**, where:
+
+- **n** denotes the size of the array,
+- **r** - the number of lamps and the maximum distance at which the sound still interferes.
+
+The second line contains **n** space-separated integers, the distances of the lamps from the beginning of the embankment. This array will be denoted as *nums*.
+
+*// Note that the function with the required parameters is already provided.*
+
+- 2 <= **n** <= 300000
+- 1 <= **nums[0]** < **nums[1]** < ... < **nums[n - 1]** <= 10^9
+- 1 <= **r** <= 10^9
+
+You should return one long integer - the number of ways to choose two distinct lamps for placing the stages so that the music does not interfere.
