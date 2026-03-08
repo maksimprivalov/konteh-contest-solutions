@@ -1,0 +1,24 @@
+You are given an integer array prices, where **prices[i]** represents the stock price on day **i**.
+
+Return an array **answer** of the same length such that:
+
+- **answer[i]** is the number of days you must wait after day **i** until the stock price becomes strictly higher than on day **i**.
+- If there is no future day for which this is possible, set **answer[i] = 0**.
+
+input:
+- The first line contains an integer **n** - the number of days.
+- The second line contains **n** space-separated integers **prices[i]** - the stock prices. 
+
+*// Note that the function with the required parameters is already provided.*
+
+output:
+You should return the array **answer** in the given function.
+
+- 1 <= **n** <= 10^5
+- 0 <= **prices[i]** <= 10^9
+
+simple test case
+8
+83 84 85 81 79 82 86 53
+
+1 1 4 2 1 1 0 0
