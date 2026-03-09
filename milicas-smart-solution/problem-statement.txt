@@ -1,0 +1,52 @@
+A logistics center is testing a new workload distribution system. Along a conveyor belt, n containers arrive in a fixed order, and the weight of each container is known.
+
+Engineer Milica must divide the sequence of containers into k non-empty consecutive segments. Each segment will be handled by a separate team.
+
+The workload of a team is defined as the sum of the weights of the containers assigned to its segment. Milica wants to organize the split so that the most heavily loaded team carries as little weight as possible.
+
+Your task is to determine the minimum possible value of the maximum team workload after an optimal partition.
+
+A segment must be a contiguous part of the original sequence.
+
+Input Format
+
+The first line contains two integers n and k - the number of containers and the number of teams.
+
+The second line contains n space-separated integers weights[i] - the weights of the containers in processing order.
+
+Constraints
+
+1 <= n <= 1000
+0 <= weights[i] <= 10^6
+1 <= k <= min(50,n)
+Output Format
+
+Print a single integer - the minimum possible value of the maximum total weight assigned to any team.
+
+Sample Input 0
+
+5 2
+7 2 5 10 8
+Sample Output 0
+
+18
+Explanation 0
+
+There are four ways to split weights into two subarrays. The best way is to split it into [7,2,5] and [10,8], where the largest sum among the two subarrays is only 18.
+
+Sample Input 1
+
+5 2
+1 2 3 4 5
+Sample Output 1
+
+9
+Explanation 1
+
+There are several ways to divide the containers into two contiguous segments:
+
+[1, 2, 3] and [4, 5] - max segment sum = 9
+[1, 2] and [3, 4, 5] - max segment sum = 12
+[1] and [2, 3, 4, 5] - max segment sum = 14
+[1, 2, 3, 4] and [5] - max segment sum = 10
+The optimal split is [1, 2, 3] and [4, 5], where the maximum workload among teams is minimized to 9.
