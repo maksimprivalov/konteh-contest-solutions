@@ -1,0 +1,26 @@
+Engineers are testing an autonomous drone. During the flight, the system records the change in the drone's battery level every second. The change can be positive (charging) or negative (consumption).
+You are given an integer array **delta** of length **n**, where **delta[i]** represents the change in energy at the i-th second. Determine how many contiguous time intervals have a total energy change exactly equal to **target**.
+A time interval is defined as a non-empty contiguous sequence of elements in the array.
+
+Input Format:
+The first line contains two space-separated integers, **n** and **target**, where:
+- **n** denotes the size of the array,
+- **target** - denotes the required total energy change for a time interval.
+The second line contains **n** integers **delta[i]**.
+*// Note that the function with the required parameters is already provided.*
+
+Constraints:
+- 1 <= n <= 2 * 10^5
+- -10^14 <= target <= 10^14
+- -10^9 <= delta[i] <= 10^9
+
+Output Format:
+Print the number of contiguous intervals whose total sum equals **target**.
+
+Simple test case:
+3 2
+1 1 1
+
+2
+
+explanation: [1,1] (posistions 1-2) and [1,1] (posistions 2-3)
