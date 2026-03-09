@@ -1,0 +1,45 @@
+You are given an n-length array of integers (we'll call it nums) and integer K.
+
+Your task is to count the number of good triplets (nums[i], nums[j], nums[k]).
+
+Let's say that the triplet is good when:
+
+i != j, i != k, j != k,
+GCD(nums[i], nums[j], nums[k]) = 1,
+nums[i] + nums[j] + nums[k] == K
+In other words, count how many triplets have a total sum equal to K and are mutually coprime.
+
+Notes:
+
+Triplets are defined by indices, not values.
+Coprime numbers are numbers whose greatest common divisor equals 1.
+Each valid triplet must consist of three distinct indices.
+Input Format
+
+The first line contains two space-separated integers, n and K, where:
+
+n denotes the size of the array,
+K represents the target sum.
+The second line contains n space-separated integers representing the elements of the array.
+
+// Note that the function with the required parameters is already provided.
+
+Constraints
+
+3 <= n <= 5000
+1 <= nums[i] <= 10^9
+1 <= K <= 2 * 10^9
+Output Format
+
+You should return one long integer - the quantity of good triplets.
+
+Sample Input 0
+
+5 10
+2 3 5 2 6
+Sample Output 0
+
+2
+Explanation 0
+
+(2, 3, 5) and (3, 5, 2)
